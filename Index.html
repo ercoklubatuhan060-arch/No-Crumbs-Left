@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>No Crumbs Left</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Helvetica Neue", sans-serif;
+}
+
+body{
+  background:#f6f5f3;
+  color:#1c1c1c;
+}
+
+.hero{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1605472560496-50c30c76c1b6");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.hero h1{
+  font-size:3.5rem;
+  letter-spacing:3px;
+}
+
+.hero p{
+  margin:20px 0 35px;
+  font-size:1.2rem;
+}
+
+.hero a{
+  padding:14px 36px;
+  background:white;
+  color:black;
+  text-decoration:none;
+  border-radius:40px;
+  font-weight:600;
+}
+
+.section{
+  padding:90px 10%;
+  text-align:center;
+}
+
+.section h2{
+  font-size:2.2rem;
+  margin-bottom:50px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:40px;
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,.08);
+  transition:.35s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card h3{
+  margin:22px 0 6px;
+}
+
+.card p{
+  color:#666;
+}
+
+.price{
+  font-size:1.4rem;
+  font-weight:700;
+  margin:14px 0;
+}
+
+.card button{
+  margin-bottom:25px;
+  padding:10px 26px;
+  border:none;
+  border-radius:30px;
+  background:black;
+  color:white;
+  cursor:pointer;
+}
+
+footer{
+  padding:40px;
+  text-align:center;
+  font-size:.85rem;
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <h1>No Crumbs Left</h1>
+  <p>Luxury custom cakes — every slice perfected</p>
+  <a href="#cakes">Start Customising</a>
+</section>
+
+<section id="cakes" class="section">
+  <h2>Choose Your Cake Size</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f">
+      <h3>Small Cake</h3>
+      <p>4 slices</p>
+      <div class="price">$25</div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+      <h3>Medium Cake</h3>
+      <p>6 slices</p>
+      <div class="price">$35</div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75">
+      <h3>Large Cake</h3>
+      <p>8 slices</p>
+      <div class="price">$50</div>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 No Crumbs Left — demo only, no payments
+</footer>
+
+</body>
+</html>
